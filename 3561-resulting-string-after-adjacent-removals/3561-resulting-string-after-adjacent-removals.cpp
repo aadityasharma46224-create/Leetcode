@@ -3,7 +3,7 @@ public:
     string resultingString(string s) {
         int n = s.size();
         int i=0;
-        while(i+1<s.size())
+        while(i<s.size())
         {
             if((s[i]==(s[i+1]+1))||(s[i]==(s[i+1]-1)) || (s[i]=='z' && s[i+1]=='a') || (s[i]=='a' && s[i+1]=='z'))
             {
